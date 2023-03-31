@@ -28,3 +28,6 @@ sonar.openapi.path.v3=*.yaml,*.yml
 sonar.login=<user_here>
 sonar.password=<password_here>
 </pre>
+
+
+Run `sonar-scanner` in directory where the spec files are.
